@@ -1,0 +1,17 @@
+F:\UNIVERSIDAD\Programacion JAVA\CTE 3- SPRING BOOT\clubes-relacionales-neon-ready\clubes-relacionales-neon-ready\src\main\java\com\example\clubesrelacionales\ClubesRelacionalesApplication.java
+F:\UNIVERSIDAD\Programacion JAVA\CTE 3- SPRING BOOT\clubes-relacionales-neon-ready\clubes-relacionales-neon-ready\src\main\java\com\example\clubesrelacionales\controller\AsociacionController.java
+F:\UNIVERSIDAD\Programacion JAVA\CTE 3- SPRING BOOT\clubes-relacionales-neon-ready\clubes-relacionales-neon-ready\src\main\java\com\example\clubesrelacionales\controller\ClubController.java
+F:\UNIVERSIDAD\Programacion JAVA\CTE 3- SPRING BOOT\clubes-relacionales-neon-ready\clubes-relacionales-neon-ready\src\main\java\com\example\clubesrelacionales\controller\CompeticionController.java
+F:\UNIVERSIDAD\Programacion JAVA\CTE 3- SPRING BOOT\clubes-relacionales-neon-ready\clubes-relacionales-neon-ready\src\main\java\com\example\clubesrelacionales\controller\EntrenadorController.java
+F:\UNIVERSIDAD\Programacion JAVA\CTE 3- SPRING BOOT\clubes-relacionales-neon-ready\clubes-relacionales-neon-ready\src\main\java\com\example\clubesrelacionales\controller\JugadorController.java
+F:\UNIVERSIDAD\Programacion JAVA\CTE 3- SPRING BOOT\clubes-relacionales-neon-ready\clubes-relacionales-neon-ready\src\main\java\com\example\clubesrelacionales\controller\MainController.java
+F:\UNIVERSIDAD\Programacion JAVA\CTE 3- SPRING BOOT\clubes-relacionales-neon-ready\clubes-relacionales-neon-ready\src\main\java\com\example\clubesrelacionales\model\Asociacion.java
+F:\UNIVERSIDAD\Programacion JAVA\CTE 3- SPRING BOOT\clubes-relacionales-neon-ready\clubes-relacionales-neon-ready\src\main\java\com\example\clubesrelacionales\model\Club.java
+F:\UNIVERSIDAD\Programacion JAVA\CTE 3- SPRING BOOT\clubes-relacionales-neon-ready\clubes-relacionales-neon-ready\src\main\java\com\example\clubesrelacionales\model\Competicion.java
+F:\UNIVERSIDAD\Programacion JAVA\CTE 3- SPRING BOOT\clubes-relacionales-neon-ready\clubes-relacionales-neon-ready\src\main\java\com\example\clubesrelacionales\model\Entrenador.java
+F:\UNIVERSIDAD\Programacion JAVA\CTE 3- SPRING BOOT\clubes-relacionales-neon-ready\clubes-relacionales-neon-ready\src\main\java\com\example\clubesrelacionales\model\Jugador.java
+F:\UNIVERSIDAD\Programacion JAVA\CTE 3- SPRING BOOT\clubes-relacionales-neon-ready\clubes-relacionales-neon-ready\src\main\java\com\example\clubesrelacionales\repository\AsociacionRepository.java
+F:\UNIVERSIDAD\Programacion JAVA\CTE 3- SPRING BOOT\clubes-relacionales-neon-ready\clubes-relacionales-neon-ready\src\main\java\com\example\clubesrelacionales\repository\ClubRepository.java
+F:\UNIVERSIDAD\Programacion JAVA\CTE 3- SPRING BOOT\clubes-relacionales-neon-ready\clubes-relacionales-neon-ready\src\main\java\com\example\clubesrelacionales\repository\CompeticionRepository.java
+F:\UNIVERSIDAD\Programacion JAVA\CTE 3- SPRING BOOT\clubes-relacionales-neon-ready\clubes-relacionales-neon-ready\src\main\java\com\example\clubesrelacionales\repository\EntrenadorRepository.java
+F:\UNIVERSIDAD\Programacion JAVA\CTE 3- SPRING BOOT\clubes-relacionales-neon-ready\clubes-relacionales-neon-ready\src\main\java\com\example\clubesrelacionales\repository\JugadorRepository.java

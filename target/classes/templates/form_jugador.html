@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Formulario Jugador</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+	<link rel="stylesheet" th:href="@{/css/futbol-styles.css}">
+</head>
+<body class="container mt-5">
+
+    <h1 th:text="${jugador.id != null} ? 'Editar Jugador' : 'Nuevo Jugador'"></h1>
+
+    <form th:action="@{/jugadores}" th:object="${jugador}" method="post" class="mt-4">
+
+        <input type="hidden" th:field="*{id}" />
+
+        <div class="mb-3">
+            <label class="form-label">Nombre:</label>
+            <input type="text" class="form-control" th:field="*{nombre}" required>
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Apellido:</label>
+            <input type="text" class="form-control" th:field="*{apellido}" required>
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Número:</label>
+            <input type="number" class="form-control" th:field="*{numero}" required>
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Posición:</label>
+            <input type="text" class="form-control" th:field="*{posicion}" required>
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Club:</label>
+            <select class="form-select" th:field="*{club}">
+                <option value="">-- Selecciona un club --</option>
+                <option th:each="club : ${clubes}"
+                        th:value="${club.id}"
+                        th:text="${club.nombre}"
+                        th:selected="${jugador.club != null} ? ${jugador.club.id} == ${club.id} : false">
+                </option>
+            </select>
+        </div>
+
+        <button type="submit" class="btn btn-success">Guardar</button>
+        <a href="/jugadores" class="btn btn-secondary">Cancelar</a>
+    </form>
+
+</body>
+</html>
